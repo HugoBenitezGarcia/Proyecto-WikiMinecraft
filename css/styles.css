@@ -1,3 +1,25 @@
+header {
+    background: #BDFFC0;
+
+}
+ul {
+    display: flex;
+    justify-content: space-between;
+}
 body {
-    background: #ABED80;
+    background-image: url("../assets/img/fondo_pagina.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+main {
+    color: white;
+    text-shadow: #000000 0 2px 0;
+    display: flex;
+    justify-content: center;
+}
+
+#Video-trailer {
 }
