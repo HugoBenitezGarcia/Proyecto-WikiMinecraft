@@ -13,12 +13,20 @@ body {
     background-position: center center;
     background-attachment: fixed;
 }
-
 main {
     color: white;
     text-shadow: #000000 0 2px 0;
-    display: flex;
+
+}
+h1 {
     justify-content: center;
+}
+
+
+section {
+
+    display: flex;
+    justify-content: space-between;
 }
 
 #Video-trailer {
