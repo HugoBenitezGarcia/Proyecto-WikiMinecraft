@@ -1,10 +1,11 @@
 header {
-    background: #BDFFC0;
+    display: flex;
+    background:white ;
 
 }
 ul {
     display: flex;
-    justify-content: space-between;
+
 }
 body {
     background-image: url("../assets/img/fondo_pagina.png");
@@ -21,13 +22,23 @@ main {
 h1 {
     justify-content: center;
 }
-
+h3 {
+    text-align: center;
+}
 
 section {
-
     display: flex;
     justify-content: space-between;
 }
-
-#Video-trailer {
+figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
+dl {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+/* Aqui voy a hacer un boton para las palabras en azul(enlaces)*/
