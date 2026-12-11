@@ -43,3 +43,4 @@
 - **Diseño adaptable y tabla comparativa:**
   - Se parte de móvil hacia pantallas mayores, ajustando la navegación `.menu_navegacion`, `.menu_opcion`, `.cabezera_menu_movil` y los elementos de `.secciones-interes` según el ancho de pantalla
 - Validación CSS y accesibilidad
+- me falta por estrucutar bien 2 html, `catalogos` y `comparativa`, no me he dado cuenta, en la proxima entrega reestructuro el html y lo hago bien 
