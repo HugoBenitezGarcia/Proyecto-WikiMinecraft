@@ -69,3 +69,16 @@ main {
     display: none;
 }
 
+@media (width <= 1000px){
+    .menu_opcion{
+        display: none;
+    }
+    .cabezera_menu_movil{
+        display: flex;
+        padding-right: 1rem;
+        font-size: 2rem;
+    }
+    .secciones-interes-elementos{
+        width: 100%;
+    }
+}
