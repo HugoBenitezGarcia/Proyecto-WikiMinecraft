@@ -5,6 +5,9 @@
 
     --color-secundario: #000000;
     --fondo-secundario: #22C1C3;
+    /* variable para el color de los enlaces (eran mas feo que una nevera por detras) */
+    --color-enlace: #231333;
+    --color-enlace-hover: #0b4f6c;
 }
 @media (prefers-color-scheme: dark){
     :root{
@@ -13,6 +16,8 @@
 
         --color-secundario: #000000;
         --fondo-secundario: #22C1C3;
+        --color-enlace: #00000;
+        --color-enlace-hover: #231333;
     }
 }
 
@@ -91,15 +96,15 @@ main {
     color: var(--color-primario);
 }
 
-/* hoover para los enlaces */
+/* hover para los enlaces */
 a {
-    color: var(--color-primario);
+    color: var(--color-enlace);
 }
 
 a:hover {
-    color: var(--fondo-secundario);
+    color: var(--color-enlace-hover);
 }
 
 a:focus-visible {
-    outline: 2px solid var(--color-primario);
+    outline: 2px solid var(--color-enlace);
 }
