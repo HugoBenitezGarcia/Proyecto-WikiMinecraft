@@ -8,26 +8,30 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <a href="#contenido-pricipal">contenido principal</a>
     <header>
+        <section class="cabecera_navegacion_arriba"></section>
         <img src="assets/img/logoweb.png" alt="logo MineWiki">
+        <a href="#contenido-pricipal">contenido principal</a>
         <p><strong>MineWki</strong></p>
-        <nav>
-            <ul>
-                <li><a href="index.html"></a>Inicio</li>
-                <li><a href="catalogo.html">Catalogo</a></li>
-                <li><a href="comparativa.html">Comparativa</a></li>
-                <li><a href="sobre-los-datos.html">sobre los datos</a></li>
-                <li><a href="propuesta.html">Proponer elementos</a></li>
+        <nav class="cabecera_navegacion">
+            <ul class="menu_navegacion">
+                <li class="menu_opcion"><a href="catalogo.html">Catalogo</a></li>
+                <li class="menu_opcion"><a href="comparativa.html">Comparativa</a></li>
+                <li class="menu_opcion"><a href="sobre-los-datos.html">sobre los datos</a></li>
+                <li class="menu_opcion"><a href="propuesta.html">Proponer elementos</a></li>
+                <li class="menu_opcion"><a href="index.html"></a>Inicio</li>
             </ul>
+        </nav>
+        <nav class="cabezera_menu_movil">
+            =
         </nav>
     </header>
 
-    <main id="contenido-pricipal">
+    <main class="contenido-pricipal">
         <h1>Informacion de Mobs, objetos y Builds de Encantamientosd de Minecraft</h1>
-        <section>
+        <section class="secciones-interes">
             <h2>Destacados</h2>
-            <article>
+            <article class="secciones-interes-elementos">
                 <h3><a href="fichas/espada-diamante.html">Espada de Diamante</a></h3>
                 <figure>
                     <img src="assets/img/espada-diamante.png" alt="Espada de Diamante">
@@ -38,7 +42,7 @@
                     <dt>Daño</dt><dd>7</dd>
                 </dl>
             </article>
-            <article>
+            <article class="secciones-interes-elementos">
                 <h3><a href="fichas/pechera-netherita.html">Pechera de netherita</a></h3>
                 <figure>
                     <img src="assets/img/pechera-netherita.png" alt="Pechera de netherita">
@@ -49,7 +53,7 @@
                     <dt>Armadura</dt><dd>+8 de proteccion</dd>
                 </dl>
             </article>
-            <article>
+            <article class="secciones-interes-elementos">
                 <h3><a href="fichas/creeper.html">Creeper</a></h3>
                 <figure>
                     <img src="assets/img/creeper.png" alt="Mob Creeper">
@@ -66,7 +70,7 @@
             <iframe id="video" src="https://www.youtube-nocookie.com/embed/MmB9b5njVbA" title="Trailer de minecraft" allowfullscreen></iframe>
         </section>
     </main>
-    <footer>
+    <footer class="pie-pagina">
         <p>MineWiki - Datos de minecraft Data API</p>
     </footer>
 </body>
