@@ -64,3 +64,8 @@ main {
     background-color: var(--fondo-secundario);
     color: var(--color-secundario);
 }
+
+.cabezera_menu_movil {
+    display: none;
+}
+
