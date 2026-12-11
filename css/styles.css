@@ -27,6 +27,16 @@
     background: linear-gradient(0deg, rgba(34, 193, 195, 0.18) 0%, rgba(111, 191, 142, 0.6) 35%, rgba(253, 187, 45, 1) 100%);
 }
 
+.menu_navegacion{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+}
+ul {
+    list-style: none;
+}
+
 /* CUERPO */
 body {
     background-image: var(--fondo-primario);
