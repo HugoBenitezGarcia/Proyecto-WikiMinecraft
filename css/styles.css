@@ -6,3 +6,12 @@
     --color-secundario: #000000;
     --fondo-secundario: #22C1C3;
 }
+@media (prefers-color-scheme: dark){
+    :root{
+        --color-primario: #ffff;
+        --fondo-primario: url("../assets/img/fondo_pagina.png");
+
+        --color-secundario: #000000;
+        --fondo-secundario: #22C1C3;
+    }
+}
