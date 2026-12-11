@@ -82,3 +82,24 @@ main {
         width: 100%;
     }
 }
+
+/* FOOTER */
+.pie-pagina {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--color-primario);
+}
+
+/* hoover para los enlaces */
+a {
+    color: var(--color-primario);
+}
+
+a:hover {
+    color: var(--fondo-secundario);
+}
+
+a:focus-visible {
+    outline: 2px solid var(--color-primario);
+}
