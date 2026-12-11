@@ -45,3 +45,22 @@ body {
     background-position: center center;
     background-attachment: fixed;
 }
+main {
+    color: var(--fondo-primario);
+    text-shadow: #ffff 0 2px 0;
+}
+
+.secciones-interes {
+    max-width: 1200px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 2rem;
+}
+
+.secciones-interes-elementos {
+    padding: 1rem;
+    background-color: var(--fondo-secundario);
+    color: var(--color-secundario);
+}
