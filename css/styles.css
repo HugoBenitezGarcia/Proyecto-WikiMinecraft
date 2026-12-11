@@ -1,65 +1,8 @@
-/* VARIABLES */
+/* variables */
 :root{
-    --color-primario: #ffff; text-shadow(#000000 0 2px 0);
-    --fondo-primario: url("../assets/img/fondo_pagina.png");
+    --color-primario: #ffff;
+    --fondo--primario: url("../assets/img/fondo_pagina.png");
 
-    --color-secundario: ;
-    --fondo-secundario: ;
+    --color-secundario: #000000;
+    --fondo-secundario: #22C1C3;
 }
-@media (prefers-color-scheme: dark){
-    :root{
-        --color-primario: ;
-        --fondo-primario: ;
-
-        --color-secundario: ;
-        --fondo-secundario: ;
-    }
-}
-/* CABECERA */
-.cabezera {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    background: #22C1C3;
-    background: linear-gradient(0deg, rgba(34, 193, 195, 0.18) 0%, rgba(111, 191, 142, 0.6) 35%, rgba(253, 187, 45, 1) 100%);
-
-}
-.menu_navegacion{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 1rem;
-}
-
-.cabecera_navegacion{
-    display: flex;
-    padding: 1rem;
-}
-ul {
-    list-style: none;
-}
-
-/* CUERPO */
-body {
-    background-image: url("../assets/img/fondo_pagina.png");
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center center;
-    background-attachment: fixed;
-}
-main {
-    color: white;
-    text-shadow: #000000 0 2px 0;
-
-}
-
-
-/* Footer */
-.pie-pagina {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: var(--color-primario);
-}
-/* Aqui voy a hacer un boton para las palabras en azul(enlaces)*/
