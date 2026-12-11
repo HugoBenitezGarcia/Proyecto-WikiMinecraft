@@ -38,3 +38,8 @@
 ## 4. Decisiones de marcado HTML5
 1. **Listas de descripción (`<dl>`, `<dt>`, `<dd>`):** Se han empleado para las estadísticas técnicas de los elementos en lugar de párrafos o listas desordenadas, ya que representan estrictamente pares de «propiedad: valor».
 2. **Estructura semántica de fichas y catálogo:** Se ha priorizado el uso de `<article>` para cada tarjeta o ficha individual debido a que su contenido tiene entidad propia y podría sindicarse por separado.
+## Fase 2, presentación
+- **Sitio publicado (GitHub Pages):** ![repo](https://github.com/HugoBenitezGarcia/Proyecto-WikiMinecraft.git)
+- **Diseño adaptable y tabla comparativa:**
+  - Se parte de móvil hacia pantallas mayores, ajustando la navegación `.menu_navegacion`, `.menu_opcion`, `.cabezera_menu_movil` y los elementos de `.secciones-interes` según el ancho de pantalla
+- Validación CSS y accesibilidad
